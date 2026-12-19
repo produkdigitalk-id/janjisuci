@@ -24,7 +24,7 @@ export const PLANS: Plan[] = [
   {
     id: "premium",
     name: "PREMIUM",
-    price: "Rp149rb",
+    price: "Rp79rb",
     period: "sekali bayar / undangan",
     tagline: "Pilihan paling populer untuk hari bahagia.",
     features: ["Semua tema premium", "Amplop digital + konfirmasi hadiah", "Tanpa watermark", "Analytics lengkap", "Galeri foto & musik latar"],
@@ -34,7 +34,7 @@ export const PLANS: Plan[] = [
   {
     id: "business",
     name: "BUSINESS",
-    price: "Rp499rb",
+    price: "Rp199rb",
     period: "per bulan",
     tagline: "Untuk WO, vendor, dan reseller undangan.",
     features: ["Undangan tanpa batas", "White label (logo & brand sendiri)", "Custom domain", "Kelola banyak klien", "Prioritas dukungan"],

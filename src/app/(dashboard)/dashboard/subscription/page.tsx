@@ -18,7 +18,7 @@ export default function SubscriptionPage() {
         <ul className="mt-4 space-y-3 text-sm">
           <li className="flex flex-wrap justify-between gap-2 border-b border-stone-50 pb-3">
             <span><strong>PREMIUM</strong> — Undangan Rania &amp; Fajar</span>
-            <span className="text-stone-400">1 Des 2026 · Rp149.000 · Lunas</span>
+            <span className="text-stone-400">1 Des 2026 · Rp79.000 · Lunas</span>
           </li>
           <li className="flex flex-wrap justify-between gap-2">
             <span><strong>FREE</strong> — Akun dibuat</span>
